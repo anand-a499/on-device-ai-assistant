@@ -1,0 +1,36 @@
+﻿type,question,expected_answer,answer,pages,seconds,correct,made_up
+easy,How many total credits does the programme have?,163,The programme has a total of 163 credits (Page 15).,18 19 15 147,3.69,1,0
+easy,How many credits are Humanities and Social Science courses?,15,The Humanities and Social Science courses (HS) have a total of 15 credits.,15 16 19 17,4.75,1,0
+easy,How many credits are Basic Science courses?,23,The Basic Science courses have 23 credits. (Page 17),17 15 16 15,2.43,1,0
+easy,How many credits are Engineering Science courses?,22,The Engineering Science courses have a total of 22 credits.,15 15 17 19,3.62,1,0
+easy,How many hours of lecture per week equal one credit?,1,1 Hr. Lecture (L) per week equals 1 Credit. (Page 15),15 20 147 152,3.15,1,0
+easy,Which degree is this model curriculum for?,B.Tech/B.E. in CSE (AI and Data Science),"The model curriculum is for a UG Degree Course in Computer Science and Engineering, specifically focusing on Artificial Intelligence and Data Science (AI&DS).",5 134 7 151,4.31,1,0
+easy,Which organisation prepared this curriculum?,AICTE,AICTE (All India Council for Technical Education) prepared this curriculum.,147 5 153 147,4.54,1,0
+easy,Are universities allowed to readjust the courses?,"Yes, within 163 credits","Yes, universities are allowed to readjust courses within the overall 163 credits as suggested by Prof. Anil D. Sahasrabudhe (Page 5).",5 147 147 19,0.99,1,0
+easy,Where can Summer Internship I be done?,"AI or data science industry, start-up, social or work from home internship etc.","Summer Internship I (EEC403) can be done in an industry, a Start-up, a research laboratory, or a center of excellence, preferably in the field related to Artificial Intelligence and Data Science (Page 122). For more detailed guidance, refer to the AICTE Internship Policy and the AICTE Internship Portal (www.internship.aicte-india.org).",122 110 19 26,4.39,0,1
+easy,Who was the Director of IIT Hyderabad on the expert committee?,Prof. Uday B. Desai,Prof. Uday B. Desai was the Director of IIT Hyderabad on the expert committee (Page 7).,7 7 9 147,2.2,1,0
+hard,"Which has more credits, Basic Science or Engineering Science courses, and by how much?","Basic Science, by 1 credit","The Basic Science courses have 23 credits, while the Engineering Science courses have 22 credits. Therefore, Basic Science courses have 1 more credit than Engineering Science courses.",17 15 15 5,2.28,1,0
+hard,"What is the combined credit total of Humanities, Basic Science and Engineering Science courses?",60,"The combined credit total of Humanities, Basic Science, and Engineering Science courses is 48 credits (15 + 23 + 22 = 60).",15 17 16 15,4.12,0,1
+hard,Compare the credits for professional electives and open electives.,"Professional 18, open 15, difference 3","The professional elective courses have a total of 18 credits (6 courses with 3 credits each), while the open elective courses have a total of 15 credits (5 courses with 3 credits each). Therefore, professional elective courses have more credits than open elective courses.",18 121 19 5,5.12,1,0
+hard,In which semester does the first AI course appear?,Semester IV (Introduction of Artificial Intelligence),"The first AI course, ""Introduction of Artificial Intelligence"" (PC202), appears in the third semester (Semester III) as per the AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science (AI&DS)) (Page 92).",19 7 110 92,5.41,0,1
+hard,Which courses are listed in Semester III?,Effective Technical Communication; Mathematics III (Probability and Statistics); Applied Digital Logic Design; Introduction to Data Structure and Algorithms; Discrete Mathematics; Digital Signal Processing; Theory of Computation; Computer Organization and Design; Lab on Software Tools and Techniques,"Semester III courses, as per the provided passages, include:
+
+1. Open Elective – II (Course Code XXNNN, Course Title, L T P Semester Year Credits: 3 0 0 V 3rd 3)
+2. Open Elective – III (Course Code XXNNN, Course Title, L T P Semester Year Credits: 3 0 0 VII 4th 3)
+
+These courses are listed under the ""Open Elective Courses (Cross Discipline Subjects)"" category in the curriculum.",19 121 15 20,4.91,0,1
+hard,Which courses are listed in Semester IV?,Environmental Science; Introduction of Artificial Intelligence; Statistical Analysis and Computing; Introduction to Data Analytics and Visualisation; Machine Learning; Architecture for Management of Large Datasets; Engineering Economics; Independent Project,"Based on the provided passages, the following courses are listed in Semester IV:
+
+1. Course Code XXNNN, Course Title Professional Elective IV, Number of Credits 3 (L: 3, T: 0, P: 0), Course Category PE.
+2. Course Code XXNNN, Course Title Open Elective III, Number of Credits 3 (L: 3, T: 0, P: 0), Course Category PE.
+
+These courses are listed on Page 121.",121 19 121 20,5.65,0,1
+hard,Which mathematics courses are in Semester III?,Mathematics III (Probability and Statistics); Discrete Mathematics,Not found in the document.,19 121 40 31,3.35,0,0
+hard,What is the course objective of Applied AI?,To acquaint students with applications of AI in a variety of fields,"The course objective of Applied AI is to acquaint the students with various applications of AI to a variety of fields. Common problems in each of the field are introduced, the specific techniques such as data pre-processing steps, feature engineering, model building, and model evaluation techniques are explained in lecture sessions, implemented, and evaluated through practical labs.",106 72 92 105,5.58,1,0
+hard,How many credits is Machine Learning?,3,Machine Learning has 3 credits.,137 96 139 141,4.45,1,0
+hard,How many credits is Engineering Economics?,2,Engineering Economics is allocated 2 credits. This information is found on Page 98 of the provided document.,98 99 15 5,4.37,1,0
+not_in_document,What is the annual tuition fee for this programme?,Not found,Not found in the document.,147 72 147 70,3.21,1,0
+not_in_document,What is the average placement salary of graduates?,Not found,Not found in the document.,7 21 5 70,4.64,1,0
+not_in_document,What JEE rank is needed for admission?,Not found,Not found in the document.,37 21 72 135,4.79,1,0
+not_in_document,Which university is ranked first for AI and Data Science?,Not found,Not found in the document.,134 3 7 136,3.93,1,0
+not_in_document,What laptop model must students buy?,Not found,Not found in the document.,148 5 7 7,4.67,1,0

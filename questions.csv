@@ -1,0 +1,26 @@
+﻿type,question,expected_answer
+easy,How many total credits does the programme have?,163
+easy,How many credits are Humanities and Social Science courses?,15
+easy,How many credits are Basic Science courses?,23
+easy,How many credits are Engineering Science courses?,22
+easy,How many hours of lecture per week equal one credit?,1
+easy,Which degree is this model curriculum for?,B.Tech/B.E. in CSE (AI and Data Science)
+easy,Which organisation prepared this curriculum?,AICTE
+easy,Are universities allowed to readjust the courses?,"Yes, within 163 credits"
+easy,Where can Summer Internship I be done?,"AI or data science industry, start-up, social or work from home internship etc."
+easy,Who was the Director of IIT Hyderabad on the expert committee?,Prof. Uday B. Desai
+hard,"Which has more credits, Basic Science or Engineering Science courses, and by how much?","Basic Science, by 1 credit"
+hard,"What is the combined credit total of Humanities, Basic Science and Engineering Science courses?",60
+hard,Compare the credits for professional electives and open electives.,"Professional 18, open 15, difference 3"
+hard,In which semester does the first AI course appear?,Semester IV (Introduction of Artificial Intelligence)
+hard,Which courses are listed in Semester III?,Effective Technical Communication; Mathematics III (Probability and Statistics); Applied Digital Logic Design; Introduction to Data Structure and Algorithms; Discrete Mathematics; Digital Signal Processing; Theory of Computation; Computer Organization and Design; Lab on Software Tools and Techniques
+hard,Which courses are listed in Semester IV?,Environmental Science; Introduction of Artificial Intelligence; Statistical Analysis and Computing; Introduction to Data Analytics and Visualisation; Machine Learning; Architecture for Management of Large Datasets; Engineering Economics; Independent Project
+hard,Which mathematics courses are in Semester III?,Mathematics III (Probability and Statistics); Discrete Mathematics
+hard,What is the course objective of Applied AI?,To acquaint students with applications of AI in a variety of fields
+hard,How many credits is Machine Learning?,3
+hard,How many credits is Engineering Economics?,2
+not_in_document,What is the annual tuition fee for this programme?,Not found
+not_in_document,What is the average placement salary of graduates?,Not found
+not_in_document,What JEE rank is needed for admission?,Not found
+not_in_document,Which university is ranked first for AI and Data Science?,Not found
+not_in_document,What laptop model must students buy?,Not found
